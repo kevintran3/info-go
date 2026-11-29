@@ -1,4 +1,4 @@
-FROM golang:1.23-alpine AS build
+FROM golang:1.26-alpine AS build
 
 WORKDIR /app
 COPY go.* ./
@@ -8,7 +8,9 @@ RUN go mod download
 RUN CGO_ENABLED=0 go build -o /go-info
 
 
-FROM alpine:3.21
+FROM alpine:3.24
+
+RUN apk upgrade --no-cache
 
 COPY --from=build /go-info /app/go-info
 WORKDIR /app
