@@ -3,8 +3,8 @@ module github.com/kevintran3/info-go
 go 1.26.0
 
 require (
-	github.com/kevintran3/cloud-detector v1.0.0
-	github.com/kevintran3/ip-info v1.0.3
+	github.com/kevintran3/cloud-detector v1.0.1
+	github.com/kevintran3/ip-info v1.0.4
 	github.com/prometheus/client_golang v1.25.0
 )
 
