@@ -4,7 +4,7 @@ WORKDIR /app
 COPY go.* ./
 COPY *.go ./
 
-RUN go mod download
+RUN apk add --no-cache git && go mod download
 RUN CGO_ENABLED=0 go build -o /go-info
 
 
